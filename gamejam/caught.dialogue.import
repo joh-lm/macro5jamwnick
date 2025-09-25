@@ -1,0 +1,15 @@
+[remap]
+
+importer="dialogue_manager_compiler_14"
+type="Resource"
+uid="uid://p3gvvavrocn1"
+path="res://.godot/imported/caught.dialogue-64fc745d40fa416834e19355e7e576d4.tres"
+
+[deps]
+
+source_file="res://caught.dialogue"
+dest_files=["res://.godot/imported/caught.dialogue-64fc745d40fa416834e19355e7e576d4.tres"]
+
+[params]
+
+defaults=true

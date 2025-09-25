@@ -1,0 +1,15 @@
+[remap]
+
+importer="dialogue_manager_compiler_14"
+type="Resource"
+uid="uid://dv1pda1uk8hr8"
+path="res://.godot/imported/escaped.dialogue-1bf5acbffddaf24f9b09a099543d1c1e.tres"
+
+[deps]
+
+source_file="res://escaped.dialogue"
+dest_files=["res://.godot/imported/escaped.dialogue-1bf5acbffddaf24f9b09a099543d1c1e.tres"]
+
+[params]
+
+defaults=true

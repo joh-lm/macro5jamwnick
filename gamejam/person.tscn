@@ -1,0 +1,165 @@
+[gd_scene load_steps=22 format=3 uid="uid://dbpe4eg2tfer8"]
+
+[ext_resource type="Script" path="res://person.gd" id="1_tpmef"]
+[ext_resource type="Texture2D" uid="uid://cofrtj6nyki2e" path="res://Art/AdultAll-Sheet.png" id="1_wxgkf"]
+[ext_resource type="AudioStream" uid="uid://bi2m4jmdweynn" path="res://walking-sound-effect-272246.mp3" id="3_gyhq6"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ovkma"]
+radius = 2.00998
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c4rm0"]
+atlas = ExtResource("1_wxgkf")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gyx56"]
+atlas = ExtResource("1_wxgkf")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_no5mt"]
+atlas = ExtResource("1_wxgkf")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wxuit"]
+atlas = ExtResource("1_wxgkf")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hnwxt"]
+atlas = ExtResource("1_wxgkf")
+region = Rect2(0, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5g5rl"]
+atlas = ExtResource("1_wxgkf")
+region = Rect2(32, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_shj4d"]
+atlas = ExtResource("1_wxgkf")
+region = Rect2(64, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6wu4t"]
+atlas = ExtResource("1_wxgkf")
+region = Rect2(96, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a0fnf"]
+atlas = ExtResource("1_wxgkf")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jv0f7"]
+atlas = ExtResource("1_wxgkf")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ttgjm"]
+atlas = ExtResource("1_wxgkf")
+region = Rect2(64, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mb0tj"]
+atlas = ExtResource("1_wxgkf")
+region = Rect2(96, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jwvhq"]
+atlas = ExtResource("1_wxgkf")
+region = Rect2(0, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3kogv"]
+atlas = ExtResource("1_wxgkf")
+region = Rect2(32, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sy8yj"]
+atlas = ExtResource("1_wxgkf")
+region = Rect2(64, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a68a8"]
+atlas = ExtResource("1_wxgkf")
+region = Rect2(96, 96, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_e84fs"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c4rm0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gyx56")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_no5mt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wxuit")
+}],
+"loop": true,
+"name": &"adult_walk_down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hnwxt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5g5rl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_shj4d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6wu4t")
+}],
+"loop": true,
+"name": &"adult_walk_left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a0fnf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jv0f7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ttgjm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mb0tj")
+}],
+"loop": true,
+"name": &"adult_walk_right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jwvhq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3kogv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sy8yj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a68a8")
+}],
+"loop": true,
+"name": &"adult_walk_up",
+"speed": 5.0
+}]
+
+[node name="Person" type="CharacterBody2D"]
+scale = Vector2(6, 6)
+script = ExtResource("1_tpmef")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(16, 3)
+scale = Vector2(5, 5)
+shape = SubResource("CircleShape2D_ovkma")
+disabled = true
+
+[node name="AdAnim" type="AnimatedSprite2D" parent="."]
+position = Vector2(16, 0)
+sprite_frames = SubResource("SpriteFrames_e84fs")
+animation = &"adult_walk_down"
+frame = 2
+frame_progress = 0.393773
+
+[node name="Timer" type="Timer" parent="."]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_gyhq6")

@@ -1,0 +1,15 @@
+[remap]
+
+importer="dialogue_manager_compiler_14"
+type="Resource"
+uid="uid://bo31gukseqoo3"
+path="res://.godot/imported/searching3.dialogue-e57c46b301c81c550ac1ff563288276f.tres"
+
+[deps]
+
+source_file="res://searching3.dialogue"
+dest_files=["res://.godot/imported/searching3.dialogue-e57c46b301c81c550ac1ff563288276f.tres"]
+
+[params]
+
+defaults=true

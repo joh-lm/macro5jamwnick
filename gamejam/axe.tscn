@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://b42ffqbvmf71i"]
+
+[ext_resource type="Script" path="res://axe.gd" id="1_3cfyn"]
+[ext_resource type="Texture2D" uid="uid://dyf3fj1ph7vem" path="res://Art/items/axe.png" id="1_bh1r5"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_hskyy"]
+radius = 124.0
+height = 718.0
+
+[node name="Axe" type="CharacterBody2D"]
+script = ExtResource("1_3cfyn")
+
+[node name="Axe" type="Sprite2D" parent="."]
+position = Vector2(418, 350)
+scale = Vector2(25.875, 23.9375)
+texture = ExtResource("1_bh1r5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(434, 379)
+rotation = 0.637439
+shape = SubResource("CapsuleShape2D_hskyy")

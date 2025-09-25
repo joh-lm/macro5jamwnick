@@ -1,0 +1,15 @@
+[remap]
+
+importer="dialogue_manager_compiler_14"
+type="Resource"
+uid="uid://bw2ywxcmkd1rq"
+path="res://.godot/imported/enterschool.dialogue-bb3669a68e38bc69c53a0d80ff779554.tres"
+
+[deps]
+
+source_file="res://enterschool.dialogue"
+dest_files=["res://.godot/imported/enterschool.dialogue-bb3669a68e38bc69c53a0d80ff779554.tres"]
+
+[params]
+
+defaults=true

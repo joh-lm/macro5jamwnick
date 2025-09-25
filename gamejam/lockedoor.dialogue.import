@@ -1,0 +1,15 @@
+[remap]
+
+importer="dialogue_manager_compiler_14"
+type="Resource"
+uid="uid://56aynecxg42u"
+path="res://.godot/imported/lockedoor.dialogue-afc084a7ecc9674dc25d6d120bb44a08.tres"
+
+[deps]
+
+source_file="res://lockedoor.dialogue"
+dest_files=["res://.godot/imported/lockedoor.dialogue-afc084a7ecc9674dc25d6d120bb44a08.tres"]
+
+[params]
+
+defaults=true

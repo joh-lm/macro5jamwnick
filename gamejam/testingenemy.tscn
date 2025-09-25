@@ -1,0 +1,45 @@
+[gd_scene load_steps=6 format=3 uid="uid://y3g68mna6oiw"]
+
+[ext_resource type="Script" path="res://path_follow_2d.gd" id="2_1rrw3"]
+[ext_resource type="PackedScene" uid="uid://dgtcexdwivnqt" path="res://main_character.tscn" id="2_lwt5b"]
+[ext_resource type="PackedScene" uid="uid://dbpe4eg2tfer8" path="res://person.tscn" id="2_wcgja"]
+
+[sub_resource type="Curve2D" id="Curve2D_n124m"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 230.333, 94.8333, 0, 0, 0, 0, 2.33333, 95.5, 0, 0, 0, 0, -7.66667, -83.5, 0, 0, 0, 0, 173.333, -68.1667, 0, 0, 0, 0, 207.333, 72.5, 0, 0, 0, 0, 228, 91.1667)
+}
+point_count = 6
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xej38"]
+radius = 46.6741
+
+[node name="testingenemy" type="Node2D"]
+
+[node name="MainCharacter" parent="." instance=ExtResource("2_lwt5b")]
+position = Vector2(3301, 114)
+
+[node name="Camera2D" type="Camera2D" parent="MainCharacter"]
+zoom = Vector2(0.25, 0.25)
+
+[node name="Path2D" type="Path2D" parent="."]
+position = Vector2(86, 18)
+scale = Vector2(6, 6)
+curve = SubResource("Curve2D_n124m")
+
+[node name="PathFollow2D" type="PathFollow2D" parent="Path2D"]
+position = Vector2(230.333, 94.8333)
+rotation = 3.13867
+rotates = false
+script = ExtResource("2_1rrw3")
+
+[node name="Person" parent="Path2D/PathFollow2D" instance=ExtResource("2_wcgja")]
+position = Vector2(-6.51206, -8.86682)
+rotation = 3.14159
+scale = Vector2(1, 1)
+
+[node name="Area2D" type="Area2D" parent="Path2D/PathFollow2D/Person"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Path2D/PathFollow2D/Person/Area2D"]
+shape = SubResource("CircleShape2D_xej38")
+
+[connection signal="body_entered" from="Path2D/PathFollow2D/Person/Area2D" to="Path2D/PathFollow2D" method="_on_area_2d_body_entered"]

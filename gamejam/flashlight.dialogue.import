@@ -1,0 +1,15 @@
+[remap]
+
+importer="dialogue_manager_compiler_14"
+type="Resource"
+uid="uid://bhpokib33x70u"
+path="res://.godot/imported/flashlight.dialogue-2840f132583700586ee1358fb396906f.tres"
+
+[deps]
+
+source_file="res://flashlight.dialogue"
+dest_files=["res://.godot/imported/flashlight.dialogue-2840f132583700586ee1358fb396906f.tres"]
+
+[params]
+
+defaults=true

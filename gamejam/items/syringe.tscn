@@ -1,0 +1,54 @@
+[gd_scene load_steps=4 format=3 uid="uid://b1lkl5p8qcbif"]
+
+[ext_resource type="Texture2D" uid="uid://1o35iax683up" path="res://Art/items/pills.png" id="2_3uw6j"]
+
+[sub_resource type="GDScript" id="GDScript_mngrr"]
+script/source = "extends CharacterBody2D
+
+@export var speed = 800 
+@export var vertical_offset = 200
+
+@export var horizontal_offset = -100  # Added horizontal offset
+@export var stop_distance = 10 
+@export var dead_zone = 5 
+@export var smooth_factor = 0.04 
+@export var speed_multiplier = 1.5
+
+@onready var player = get_parent().get_parent().get_node(\"MainCharacter\")
+
+func _physics_process(delta):
+	if player:
+		var player_position = player.position - Vector2(0, vertical_offset)
+		var distance = position.distance_to(player_position)
+		var dynamic_speed = speed + (distance * speed_multiplier)
+
+		if distance > stop_distance:
+			var target_direction = (player_position - position).normalized()
+			velocity = velocity.lerp(target_direction * dynamic_speed, smooth_factor)
+			look_at(player_position)
+		elif distance <= stop_distance + dead_zone:
+			velocity = velocity.lerp(Vector2.ZERO, smooth_factor)
+
+		move_and_slide()
+"
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_2ex4l"]
+radius = 141.5
+height = 467.209
+
+[node name="Syringe" type="CharacterBody2D"]
+position = Vector2(604, 286)
+script = SubResource("GDScript_mngrr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-602.922, -286.922)
+rotation = 1.56905
+scale = Vector2(1.01462, 1.01)
+shape = SubResource("CapsuleShape2D_2ex4l")
+disabled = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-623.922, -286.922)
+rotation = 1.98269
+scale = Vector2(16, 16)
+texture = ExtResource("2_3uw6j")

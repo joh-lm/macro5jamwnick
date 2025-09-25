@@ -1,0 +1,15 @@
+[remap]
+
+importer="dialogue_manager_compiler_14"
+type="Resource"
+uid="uid://dvvx2imvmsahv"
+path="res://.godot/imported/key2.dialogue-97e8e2aa4435c7d4ffb7cee8396a4e9e.tres"
+
+[deps]
+
+source_file="res://key2.dialogue"
+dest_files=["res://.godot/imported/key2.dialogue-97e8e2aa4435c7d4ffb7cee8396a4e9e.tres"]
+
+[params]
+
+defaults=true

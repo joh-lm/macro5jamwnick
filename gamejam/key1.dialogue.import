@@ -1,0 +1,15 @@
+[remap]
+
+importer="dialogue_manager_compiler_14"
+type="Resource"
+uid="uid://bnj8jyjul07c7"
+path="res://.godot/imported/key1.dialogue-7cf9eb13d9efa9afa84e46197ee5842e.tres"
+
+[deps]
+
+source_file="res://key1.dialogue"
+dest_files=["res://.godot/imported/key1.dialogue-7cf9eb13d9efa9afa84e46197ee5842e.tres"]
+
+[params]
+
+defaults=true

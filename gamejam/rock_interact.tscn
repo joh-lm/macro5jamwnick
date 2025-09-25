@@ -1,0 +1,25 @@
+[gd_scene load_steps=4 format=3 uid="uid://c64q0t6dk0o8y"]
+
+[ext_resource type="Script" path="res://rock_interact.gd" id="1_k83po"]
+[ext_resource type="PackedScene" uid="uid://bnkhx3djnnqir" path="res://einteract.tscn" id="1_p82vm"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_00k8a"]
+radius = 109.018
+
+[node name="RockInteract" type="Area2D"]
+script = ExtResource("1_k83po")
+
+[node name="Control" parent="." instance=ExtResource("1_p82vm")]
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = -186.0
+offset_top = -170.0
+offset_right = -186.0
+offset_bottom = -170.0
+grow_horizontal = 1
+grow_vertical = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 2)
+shape = SubResource("CircleShape2D_00k8a")

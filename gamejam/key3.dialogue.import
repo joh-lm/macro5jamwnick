@@ -1,0 +1,15 @@
+[remap]
+
+importer="dialogue_manager_compiler_14"
+type="Resource"
+uid="uid://dsrg2ktbvdogv"
+path="res://.godot/imported/key3.dialogue-c3f584b32d50d8065ec11acccbc80e1a.tres"
+
+[deps]
+
+source_file="res://key3.dialogue"
+dest_files=["res://.godot/imported/key3.dialogue-c3f584b32d50d8065ec11acccbc80e1a.tres"]
+
+[params]
+
+defaults=true

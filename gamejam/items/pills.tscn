@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://c1wl6fwfq704i"]
+
+[ext_resource type="Script" path="res://items/pills.gd" id="1_vwt1e"]
+[ext_resource type="Texture2D" uid="uid://1o35iax683up" path="res://Art/items/pills.png" id="2_nnrj2"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_q3wow"]
+radius = 67.4124
+height = 220.986
+
+[node name="Pills" type="CharacterBody2D"]
+script = ExtResource("1_vwt1e")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(2.59558, 0.595642)
+rotation = 1.56905
+scale = Vector2(1.01462, 1.01)
+shape = SubResource("CapsuleShape2D_q3wow")
+disabled = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-10.3261, 0.673859)
+rotation = 1.98269
+scale = Vector2(8, 8)
+texture = ExtResource("2_nnrj2")
